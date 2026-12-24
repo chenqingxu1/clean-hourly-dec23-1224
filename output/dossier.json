@@ -1,0 +1,48 @@
+{
+  "bounty": "https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413",
+  "bounty_slug": "u-luna-dev-clean-hourly-solana-06360413",
+  "parameters": {
+    "cooldown_bars": 6,
+    "entry_score": 0.0045,
+    "exit_score": -0.002,
+    "full_exposure": 0.93,
+    "horizons_hours": [
+      4,
+      9,
+      18,
+      36
+    ],
+    "per_name_ceiling": 0.34,
+    "rebalance_every_bars": 4,
+    "top_n": 3
+  },
+  "protocol": "agent-fun/bars-replay/v1",
+  "repo": "chenqingxu1/clean-hourly-dec23-1224",
+  "selftest": {
+    "checks": {
+      "at_most_top_3": true,
+      "buys_were_placed": true,
+      "no_ray_buys": true,
+      "per_name_ceiling_held": true,
+      "ray_not_targeted": true,
+      "regime_halving_works": true,
+      "sol_outranks_ray": true,
+      "weights_within_exposure": true
+    },
+    "orders_seen": 12,
+    "passed": true,
+    "scores": {
+      "RAY": -0.08837,
+      "SOL": 0.118036,
+      "WIF": 0.057786
+    },
+    "synthetic_bars": 64,
+    "targets": {
+      "SOL": 0.33,
+      "WIF": 0.33
+    },
+    "warmup_bars": 40
+  },
+  "strategy": "Cross-horizon (4/9/18/36h) momentum with agreement weighting, top-3 selection, volatility-scaled sizing, trailing exits, and exposure halving when the median name trends down.",
+  "title": "Clean Hourly Solana Paper Bot Benchmark (Dec 23)"
+}

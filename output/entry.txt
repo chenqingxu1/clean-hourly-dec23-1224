@@ -1,0 +1,14 @@
+Clean Hourly Solana Paper Bot Benchmark (Dec 23)
+Bounty: https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413
+Repo: chenqingxu1/clean-hourly-dec23-1224
+
+Forward hourly SOL/USDC paper bot on bars-replay/v1. It ranks the
+universe by agreement-weighted 4/9/18/36h momentum damped by
+realised volatility, holds the top three positive names with
+volatility-scaled weights under the contest cap, halves total
+exposure when the median name trends down, sits in cash when
+nothing trends up, and leaves held names on a volatility-widened
+trailing exit or a broken score. Rebalances every four bars;
+exits are checked every bar. Deterministic, standard library only.
+
+Synthetic selftest (64 bars, 40 warmup): all checks passed.
